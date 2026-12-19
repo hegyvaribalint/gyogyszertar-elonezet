@@ -116,13 +116,6 @@
   },
   {
    "@type": "OpeningHoursSpecification",
-   "validFrom": "2026-12-27",
-   "validThrough": "2026-12-27",
-   "opens": "00:00",
-   "closes": "23:59"
-  },
-  {
-   "@type": "OpeningHoursSpecification",
    "validFrom": "2026-12-31",
    "validThrough": "2026-12-31",
    "opens": "00:00",
@@ -259,18 +252,6 @@
 
 
 <main id="tartalom">
-<div id="unnepi-sav" hidden style="background:#e01f76;color:#fff;text-align:center;padding:12px 16px;font-size:16px;line-height:1.45">
-  <strong style="font-size:18px" data-karacsony="DECEMBER 24-25-26-27-ÉN IS NYITVA TARTUNK 0-24-BEN!" data-szilveszter="DECEMBER 31-ÉN ÉS JANUÁR 1-JÉN IS NYITVA TARTUNK 0-24-BEN!"></strong><br>
-  Ügyeleti díj nélkül várjuk kedves betegeinket a MEGÚJULT GYÓGYSZERTÁRUNKBAN! 1047 Budapest, Attila utca 12–18. B épület földszint 4.
-  <a href="https://maps.app.goo.gl/Jhm23XkQrNjoQrJD8" rel="noopener" data-esemeny="click_route" style="color:#fff;text-decoration:underline;font-weight:700;white-space:nowrap">Útvonaltervezés</a>
-</div>
-<script>
-/* Ünnepi sáv: csak 2026.12.22. és 2027.01.01. között látszik (magyar idő), előnézet: ?unnepi_elonezet=karacsony vagy =szilveszter */
-(function(){var s=document.getElementById("unnepi-sav"),q=(location.search.match(/unnepi_elonezet=(karacsony|szilveszter)/)||[])[1];
-var d=new Intl.DateTimeFormat("sv-SE",{timeZone:"Europe/Budapest"}).format(new Date());
-var v=q||(d>="2026-12-22"&&d<="2026-12-27"?"karacsony":d>="2026-12-28"&&d<="2027-01-01"?"szilveszter":"");
-if(!v)return;var b=s.querySelector("strong");b.textContent=b.getAttribute("data-"+v);s.hidden=false;})();
-</script>
 <section class="hero">
   <div class="wrap hero-grid">
     <div>
